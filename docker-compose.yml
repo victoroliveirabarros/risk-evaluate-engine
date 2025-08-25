@@ -1,0 +1,14 @@
+services:
+  risk-engine:
+    build: .
+    container_name: risk-engine
+    ports:
+      - 8070:8070
+    volumes:
+      - .:/app
+    networks:
+      - risk-engine-network
+
+networks:
+  risk-engine-network:
+    external: true
